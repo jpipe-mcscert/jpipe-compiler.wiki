@@ -1,0 +1,1 @@
+jPipe is an open-source software (MIT License) developed at [McSCert](https://mcscert.ca) (McMaster University).
