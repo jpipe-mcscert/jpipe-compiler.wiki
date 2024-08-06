@@ -11,3 +11,8 @@
 
 ### VS Code extension (langium)
 
+- to build the extension (from the langium directory): vsce package
+- to publish the extension (from the langium directory): vsce publish
+  - Ensure the compiler is embedded in the `./jar` directory, as `jpipe.jar`.
+
+- McSCert management portal on VS Marketplace: [https://marketplace.visualstudio.com/manage/publishers/mcscert](https://marketplace.visualstudio.com/manage/publishers/mcscert)
